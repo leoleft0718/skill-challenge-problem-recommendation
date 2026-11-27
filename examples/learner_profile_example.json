@@ -1,0 +1,30 @@
+{
+  "participant_id": "P01",
+  "note": "Anonymized final learner profile of participant P01 generated after 5 diagnostic problems (English translation of the original Japanese profile).",
+  "response_stats": {
+    "count": 5,
+    "avg_confidence": "4.40",
+    "avg_challenge": "2.40",
+    "avg_gap": "2.00"
+  },
+  "ai_profile": {
+    "confidence_patterns": {
+      "high_confidence_features": "Problems to which known formulas or solution methods can be applied, such as equations, matrices, and inverse matrices. Confidence is particularly high for problems with clear computational procedures and basic calculation problems.",
+      "low_confidence_features": "Confidence decreases when definitions are forgotten or remain ambiguous."
+    },
+    "challenge_patterns": {
+      "high_challenge_features": "Problems requiring case analysis, or problems involving concepts whose definitions are only ambiguously understood.",
+      "low_challenge_features": "Problems solvable with knowledge of equations and matrices. Perceived challenge is low especially for problems addressable with direct knowledge, such as the inverse formula for a 2x2 square matrix, and for problems perceived as easy. Basic calculation problems are similarly perceived as having low challenge."
+    },
+    "gap_analysis": {
+      "overall_tendency": "Overconfidence tendency",
+      "gap_zero_features": "Cases where the problem difficulty is perceived to match the learner's own knowledge level, or where knowledge is uncertain (such as having forgotten a definition).",
+      "gap_large_features": "The gap becomes large when understanding of definitions is ambiguous, or when perceived challenge is extremely low relative to confidence, as observed here. Overconfidence tends to be particularly pronounced for problems solvable merely by applying formulas and for basic calculation problems."
+    },
+    "recommendation_profile": {
+      "target_problem_features": "Standard calculation problems that verify understanding of basic formulas, yet require slight application rather than mere formula substitution in order to avoid overconfidence; problems that test accurate understanding of definitions; and calculation problems that assess comprehension of the meaning behind the computation rather than simple calculation alone.",
+      "avoid_features": "Problems with ambiguous definitions, problems requiring complex case analysis, or overly simple problems solvable merely by applying a formula as-is."
+    },
+    "summary": "The learner tends to feel confident in, and perceive low challenge from, problems to which known formulas and solution methods can be applied. An overconfidence tendency is particularly evident for basic calculation problems. Going forward, it is necessary to provide problems that test understanding of definitions, problems that require applying foundational knowledge, and problems that ask about the meaning of computations."
+  }
+}

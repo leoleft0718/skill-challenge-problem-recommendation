@@ -1,0 +1,322 @@
+{
+  "total_problems": 35,
+  "domain": "Linear Algebra",
+  "language": "en (translated from original Japanese)",
+  "problems": [
+    {
+      "problem_id": "2-7-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine the $2 \\times 2$ square matrices $P, Q_\\theta, R_\\theta$ satisfying the following.",
+      "description_main_ja": "次を満たす2次正方行列 $P, Q_\\theta, R_\\theta$ を定めよ。",
+      "description_sub": "Let $(x',y')$ be the point obtained by rotating the point $(x,y)$ about the origin by an angle $\\theta$. Express the relationship between the two points in the form $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=Q_\\theta\\begin{bmatrix}x\\\\ y\\end{bmatrix}$.",
+      "description_sub_ja": "点 $(x,y)$ を原点の周りに角 $\\theta$ だけ回転移動した点を $(x',y')$ とするとき、2点の関係を $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=Q_\\theta\\begin{bmatrix}x\\\\ y\\end{bmatrix}$ の形に書き表せ。"
+    },
+    {
+      "problem_id": "2-7-(3)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine the $2 \\times 2$ square matrices $P, Q_\\theta, R_\\theta$ satisfying the following.",
+      "description_main_ja": "次を満たす2次正方行列 $P, Q_\\theta, R_\\theta$ を定めよ。",
+      "description_sub": "Let $l_\\theta$ be the line rotated about the origin by an angle $\\theta$. Let $(x',y')$ be the reflection of the point $(x,y)$ across $l_\\theta$. Express the relationship between the two points in the form $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=R_\\theta\\begin{bmatrix}x\\\\ y\\end{bmatrix}$.",
+      "description_sub_ja": "原点の周りに角 $\\theta$ だけ回転移動した直線を $l_\\theta$ とする。点 $(x,y)$ を $l_\\theta$ に関して対称移動した点を $(x',y')$ とするとき、2点の関係を $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=R_\\theta\\begin{bmatrix}x\\\\ y\\end{bmatrix}$ の形に書き表せ。"
+    },
+    {
+      "problem_id": "2-Rep-2",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Let $X=\\begin{bmatrix}1&1\\\\ -1&1\\\\ 2&1\\end{bmatrix}, Y=\\begin{bmatrix}-1&2\\\\ 1&-1\\end{bmatrix}$.",
+      "description_main_ja": "$X=\\begin{bmatrix}1&1\\\\ -1&1\\\\ 2&1\\end{bmatrix}, Y=\\begin{bmatrix}-1&2\\\\ 1&-1\\end{bmatrix}$ とする。",
+      "description_sub": "Among $XY, YX, XY'X, Y'XY, XYX$, list all products that are defined and compute each product.",
+      "description_sub_ja": "$XY, YX, XY'X, Y'XY, XYX$ のうちで積が定義されているものをすべて挙げ、それぞれ積を求めよ。"
+    },
+    {
+      "problem_id": "4-1-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Perform elementary row operations on the following matrix to transform it into reduced row echelon form.",
+      "description_main_ja": "次の行列に行基本変形を行い、簡約行列に変形せよ。",
+      "description_sub": "$\\begin{bmatrix}0&-1&2\\\\ 1&0&-1\\\\ 0&0&0\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}0&-1&2\\\\ 1&0&-1\\\\ 0&0&0\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "4-Rep-2",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Find the rank of the following matrix (consider cases according to the value of $a$).",
+      "description_main_ja": "次の行列の階数を求めよ。($a$ の値に応じて場合分けせよ)",
+      "description_sub": "$\\begin{bmatrix}a&2a+2&5\\\\ a+3&a^2&2\\\\ -1&1&1\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}a&2a+2&5\\\\ a+3&a^2&2\\\\ -1&1&1\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "8-1-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Let $A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}, \\tilde{A}=\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}, B=\\begin{bmatrix}e&f\\\\ g&h\\end{bmatrix}$.",
+      "description_main_ja": "$A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}, \\tilde{A}=\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}, B=\\begin{bmatrix}e&f\\\\ g&h\\end{bmatrix}$ とする。",
+      "description_sub": "Compute $A\\tilde{A}$.",
+      "description_sub_ja": "$A\\tilde{A}$ を計算せよ。"
+    },
+    {
+      "problem_id": "8-1-(5)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Let $A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}, \\tilde{A}=\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}, B=\\begin{bmatrix}e&f\\\\ g&h\\end{bmatrix}$.",
+      "description_main_ja": "$A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}, \\tilde{A}=\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}, B=\\begin{bmatrix}e&f\\\\ g&h\\end{bmatrix}$ とする。",
+      "description_sub": "Show that $|A|\\neq 0$ is equivalent to $A$ being invertible.",
+      "description_sub_ja": "$|A|\\neq 0$ と $A$ が正則であることは同値であることを示せ。"
+    },
+    {
+      "problem_id": "8-2-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine whether the following matrix is invertible. Furthermore, if it is invertible, find its inverse matrix.",
+      "description_main_ja": "以下の行列が正則かどうか調べよ。さらに、正則であれば逆行列を求めよ。",
+      "description_sub": "$\\begin{bmatrix}e^x&-1\\\\ 0&e^y\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}e^x&-1\\\\ 0&e^y\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "2-4-(3)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Given $A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$, find the following matrix.",
+      "description_main_ja": "$A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$ のとき、次の行列を求めよ。",
+      "description_sub": "$BC$",
+      "description_sub_ja": "$BC$"
+    },
+    {
+      "problem_id": "2-4-(4)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Given $A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$, find the following matrix.",
+      "description_main_ja": "$A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$ のとき、次の行列を求めよ。",
+      "description_sub": "$A C^t B^t$",
+      "description_sub_ja": "$A C^t B^t$"
+    },
+    {
+      "problem_id": "2-7-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine the $2 \\times 2$ square matrices $P, Q_\\theta, R_\\theta$ satisfying the following.",
+      "description_main_ja": "次を満たす2次正方行列 $P, Q_\\theta, R_\\theta$ を定めよ。",
+      "description_sub": "Let $(x',y')$ be the reflection of the point $(x,y)$ across the $x$-axis. Express the relationship between the two points in the form $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=P\\begin{bmatrix}x\\\\ y\\end{bmatrix}$.",
+      "description_sub_ja": "点 $(x,y)$ を $x$ 軸に関して対称移動した点を $(x',y')$ とするとき、2点の関係を $\\begin{bmatrix}x'\\\\ y'\\end{bmatrix}=P\\begin{bmatrix}x\\\\ y\\end{bmatrix}$ の形に書き表せ。"
+    },
+    {
+      "problem_id": "8-2-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine whether the following matrix is invertible. Furthermore, if it is invertible, find its inverse matrix.",
+      "description_main_ja": "以下の行列が正則かどうか調べよ。さらに、正則であれば逆行列を求めよ。",
+      "description_sub": "$\\begin{bmatrix}\\lambda&-1\\\\ 1&\\lambda-2\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}\\lambda&-1\\\\ 1&\\lambda-2\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "8-2-(3)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine whether the following matrix is invertible. Furthermore, if it is invertible, find its inverse matrix.",
+      "description_main_ja": "以下の行列が正則かどうか調べよ。さらに、正則であれば逆行列を求めよ。",
+      "description_sub": "$\\begin{bmatrix}2&1&3\\\\ 3&2&5\\\\ 1&2&3\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}2&1&3\\\\ 3&2&5\\\\ 1&2&3\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "8-2-(4)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine whether the following matrix is invertible. Furthermore, if it is invertible, find its inverse matrix.",
+      "description_main_ja": "以下の行列が正則かどうか調べよ。さらに、正則であれば逆行列を求めよ。",
+      "description_sub": "$\\begin{bmatrix}1&1&-2\\\\ 3&2&-4\\\\ -2&0&2\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}1&1&-2\\\\ 3&2&-4\\\\ -2&0&2\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "8-2-(5)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Determine whether the following matrix is invertible. Furthermore, if it is invertible, find its inverse matrix.",
+      "description_main_ja": "以下の行列が正則かどうか調べよ。さらに、正則であれば逆行列を求めよ。",
+      "description_sub": "$\\begin{bmatrix}0&0&1&0\\\\ 0&-1&0&0\\\\ -1&0&2&0\\\\ 0&1&-1&1\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}0&0&1&0\\\\ 0&-1&0&0\\\\ -1&0&2&0\\\\ 0&1&-1&1\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "8-4-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For $A=\\begin{bmatrix}1&1&0\\\\ 2&3&-2\\\\ 3&4&-3\\end{bmatrix}, B=\\begin{bmatrix}0&-1&2\\\\ 1&0&-3\\\\ -2&3&0\\end{bmatrix}$, answer the following question.",
+      "description_main_ja": "$A=\\begin{bmatrix}1&1&0\\\\ 2&3&-2\\\\ 3&4&-3\\end{bmatrix}, B=\\begin{bmatrix}0&-1&2\\\\ 1&0&-3\\\\ -2&3&0\\end{bmatrix}$ に対して以下の問いに答えよ。",
+      "description_sub": "Find the $3 \\times 3$ square matrix $X$ satisfying $AX=B$.",
+      "description_sub_ja": "$AX=B$ を満たす3次正方行列 $X$ を求めよ。"
+    },
+    {
+      "problem_id": "8-4-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For $A=\\begin{bmatrix}1&1&0\\\\ 2&3&-2\\\\ 3&4&-3\\end{bmatrix}, B=\\begin{bmatrix}0&-1&2\\\\ 1&0&-3\\\\ -2&3&0\\end{bmatrix}$, answer the following question.",
+      "description_main_ja": "$A=\\begin{bmatrix}1&1&0\\\\ 2&3&-2\\\\ 3&4&-3\\end{bmatrix}, B=\\begin{bmatrix}0&-1&2\\\\ 1&0&-3\\\\ -2&3&0\\end{bmatrix}$ に対して以下の問いに答えよ。",
+      "description_sub": "Find the $3 \\times 3$ square matrix $Y$ satisfying $YA=B$.",
+      "description_sub_ja": "$YA=B$ を満たす3次正方行列 $Y$ を求めよ。"
+    },
+    {
+      "problem_id": "8-6-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "A square matrix $A$ is called an orthogonal matrix if it satisfies $^tAA=E$. Answer the following for the matrix below.",
+      "description_main_ja": "正方行列 $A$ が $^tAA=E$ を満たすとき $A$ を直交行列という。以下の行列について答えよ。",
+      "description_sub": "Show that $P=\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\ \\sin\\theta&\\cos\\theta\\end{bmatrix}$ is an orthogonal matrix. Furthermore, find the inverse matrix of $P$.",
+      "description_sub_ja": "$P=\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\ \\sin\\theta&\\cos\\theta\\end{bmatrix}$ は直交行列であることを示せ。さらに、$P$ の逆行列を求めよ。"
+    },
+    {
+      "problem_id": "8-6-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "A square matrix $A$ is called an orthogonal matrix if it satisfies $^tAA=E$. Answer the following for the matrix below.",
+      "description_main_ja": "正方行列 $A$ が $^tAA=E$ を満たすとき $A$ を直交行列という。以下の行列について答えよ。",
+      "description_sub": "Show that $Q=\\begin{bmatrix}\\sin\\theta\\cos\\varphi&\\cos\\theta\\cos\\varphi&-\\sin\\varphi\\\\ \\sin\\theta\\sin\\varphi&\\cos\\theta\\sin\\varphi&\\cos\\varphi\\\\ \\cos\\theta&-\\sin\\theta&0\\end{bmatrix}$ is an orthogonal matrix. Furthermore, find the inverse matrix of $Q$.",
+      "description_sub_ja": "$Q=\\begin{bmatrix}\\sin\\theta\\cos\\varphi&\\cos\\theta\\cos\\varphi&-\\sin\\varphi\\\\ \\sin\\theta\\sin\\varphi&\\cos\\theta\\sin\\varphi&\\cos\\varphi\\\\ \\cos\\theta&-\\sin\\theta&0\\end{bmatrix}$ は直交行列であることを示せ。さらに、$Q$ の逆行列を求めよ。"
+    },
+    {
+      "problem_id": "8-6-(3)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "A square matrix $A$ is called an orthogonal matrix if it satisfies $^tAA=E$. Answer the following for the matrix below.",
+      "description_main_ja": "正方行列 $A$ が $^tAA=E$ を満たすとき $A$ を直交行列という。以下の行列について答えよ。",
+      "description_sub": "Let $R$ be the matrix from Problem 5(3). When $r\\sin\\theta \\neq 0$, find the inverse matrix of $R$.",
+      "description_sub_ja": "問5(3)の行列を $R$ とする。$r\\sin\\theta \\neq 0$ のとき、$R$ の逆行列を求めよ。"
+    },
+    {
+      "problem_id": "8-Rep-1-(ii)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Let $A=\\begin{bmatrix}2&k&4\\\\ 1&1&-1\\\\ 4&2&1\\end{bmatrix}$.",
+      "description_main_ja": "$A=\\begin{bmatrix}2&k&4\\\\ 1&1&-1\\\\ 4&2&1\\end{bmatrix}$ とする。",
+      "description_sub": "When $k=-1$, find the inverse matrix $A^{-1}$ of $A$.",
+      "description_sub_ja": "$k=-1$ のとき、$A$ の逆行列 $A^{-1}$ を求めよ。"
+    },
+    {
+      "problem_id": "10-2-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Let $\\tilde{A}$ be the adjugate matrix of a square matrix $A$ of order $n$, and let $E$ be the identity matrix of order $n$.",
+      "description_main_ja": "$n$ 次正方行列 $A$ の余因子行列を $\\tilde{A}$、$n$ 次単位行列を $E$ とする。",
+      "description_sub": "Express $|\\tilde{A}|$ in terms of $|A|$.",
+      "description_sub_ja": "$|\\tilde{A}|$ を $|A|$ を用いて表せ。"
+    },
+    {
+      "problem_id": "10-6-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Find the adjugate matrix $\\tilde{A}$ of the following matrix $A$, and furthermore, if $A$ is invertible, find $A^{-1}$.\n$A=\\begin{bmatrix}0&1&1\\\\ 1&0&1\\\\ 1&1&0\\end{bmatrix}$",
+      "description_main_ja": "次の行列 $A$ の余因子行列 $\\tilde{A}$ を求め、さらに $A$ が正則である場合には $A^{-1}$ を求めよ。\\n$A=\\begin{bmatrix}0&1&1\\\\ 1&0&1\\\\ 1&1&0\\end{bmatrix}$",
+      "description_sub": "Find $\\tilde{A}$, and also find $A^{-1}$.",
+      "description_sub_ja": "$\\tilde{A}$ を求めよ。また $A^{-1}$ を求めよ。"
+    },
+    {
+      "problem_id": "10-Rep-1-(ii)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Consider the following two matrices $A, B$.\n$A=\\begin{bmatrix}1&0&-1&1\\\\ 2&1&0&1\\\\ 1&1&-1&0\\\\ 0&3&2&1\\end{bmatrix}, B=\\begin{bmatrix}4&-4&-3&9\\\\ 3&-1&-4&5\\\\ 8&5&-8&-9\\\\ 3&0&4&8\\end{bmatrix}$",
+      "description_main_ja": "次の2つの行列 $A, B$ を考える。\\n$A=\\begin{bmatrix}1&0&-1&1\\\\ 2&1&0&1\\\\ 1&1&-1&0\\\\ 0&3&2&1\\end{bmatrix}, B=\\begin{bmatrix}4&-4&-3&9\\\\ 3&-1&-4&5\\\\ 8&5&-8&-9\\\\ 3&0&4&8\\end{bmatrix}$",
+      "description_sub": "Find the $(4,1)$-entry of the adjugate matrix of $A$. Furthermore, use it to find the $(4,1)$-entry of $A^{-1}$.",
+      "description_sub_ja": "$A$ の余因子行列の $(4,1)$ 成分を求めよ。さらにそれを用いて、$A^{-1}$ の $(4,1)$ 成分を求めよ。"
+    },
+    {
+      "problem_id": "7-(15)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For $a_1=\\begin{bmatrix}1\\\\ 0\\\\ 2\\\\ 3\\end{bmatrix}, a_2=\\begin{bmatrix}1\\\\ 1\\\\ -2\\\\ 2\\end{bmatrix}, a_3=\\begin{bmatrix}3\\\\ 2\\\\ 1\\\\ 0\\end{bmatrix}, b=\\begin{bmatrix}1\\\\ 1\\\\ 4\\\\ k\\end{bmatrix}$, answer the following question.",
+      "description_main_ja": "$a_1=\\begin{bmatrix}1\\\\ 0\\\\ 2\\\\ 3\\end{bmatrix}, a_2=\\begin{bmatrix}1\\\\ 1\\\\ -2\\\\ 2\\end{bmatrix}, a_3=\\begin{bmatrix}3\\\\ 2\\\\ 1\\\\ 0\\end{bmatrix}, b=\\begin{bmatrix}1\\\\ 1\\\\ 4\\\\ k\\end{bmatrix}$ について、次の問いに答えよ。",
+      "description_sub": "Find the condition on $k$ for there to exist real numbers $c_1,c_2,c_3$ satisfying $b=c_1a_1+c_2a_2+c_3a_3$.",
+      "description_sub_ja": "$b=c_1a_1+c_2a_2+c_3a_3$ を満たす実数 $c_1,c_2,c_3$ が存在するための $k$ の条件を求めよ。"
+    },
+    {
+      "problem_id": "6-(12)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For the matrix $\\begin{bmatrix}2&1&1\\\\ 1&-2&0\\\\ 1&2&1\\end{bmatrix}$, answer the following question.",
+      "description_main_ja": "行列 $\\begin{bmatrix}2&1&1\\\\ 1&-2&0\\\\ 1&2&1\\end{bmatrix}$ について、次の問いに答えよ。",
+      "description_sub": "Find the third column vector of its inverse matrix.",
+      "description_sub_ja": "逆行列の第3列ベクトルを求めよ。"
+    },
+    {
+      "problem_id": "8-(18)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For the matrix $A=\\begin{bmatrix}1&3&1\\\\ 2&5&2\\\\ 3&4&0\\end{bmatrix}$, let $\\tilde{A}$ be its adjugate matrix.",
+      "description_main_ja": "行列 $A=\\begin{bmatrix}1&3&1\\\\ 2&5&2\\\\ 3&4&0\\end{bmatrix}$ について、$\\tilde{A}$ をその余因子行列とする。",
+      "description_sub": "Find the third column vector of $\\tilde{A}$.",
+      "description_sub_ja": "$\\tilde{A}$ の第3列ベクトルを求めよ。"
+    },
+    {
+      "problem_id": "8-(19)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For the matrix $A=\\begin{bmatrix}1&3&1\\\\ 2&5&2\\\\ 3&4&0\\end{bmatrix}$, let $\\tilde{A}$ be its adjugate matrix.",
+      "description_main_ja": "行列 $A=\\begin{bmatrix}1&3&1\\\\ 2&5&2\\\\ 3&4&0\\end{bmatrix}$ について、$\\tilde{A}$ をその余因子行列とする。",
+      "description_sub": "Find $A\\tilde{A}$.",
+      "description_sub_ja": "$A\\tilde{A}$ を求めよ。"
+    },
+    {
+      "problem_id": "4-1-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Perform elementary row operations on the following matrix to transform it into reduced row echelon form.",
+      "description_main_ja": "次の行列に行基本変形を行い、簡約行列に変形せよ。",
+      "description_sub": "$\\begin{bmatrix}0&0\\\\ -2&3\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}0&0\\\\ -2&3\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "4-3-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Transform the following matrix into reduced row echelon form using a sequence of elementary row operations, and find its rank.",
+      "description_main_ja": "次の行列を何回かの行基本変形で簡約行列に変形し、階数（rank）を求めよ。",
+      "description_sub": "$\\begin{bmatrix}0&-1&3&6\\\\ 2&5&3&4\\\\ 3&7&6&9\\end{bmatrix}$",
+      "description_sub_ja": "$\\begin{bmatrix}0&-1&3&6\\\\ 2&5&3&4\\\\ 3&7&6&9\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "2-4-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Given $A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$, find the following matrix.",
+      "description_main_ja": "$A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$ のとき、次の行列を求めよ。",
+      "description_sub": "$2A-3B$",
+      "description_sub_ja": "$2A-3B$"
+    },
+    {
+      "problem_id": "2-4-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Given $A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$, find the following matrix.",
+      "description_main_ja": "$A=\\begin{bmatrix}2&-1&1\\\\ 1&0&-1\\end{bmatrix}, B=\\begin{bmatrix}-2&1&2\\\\ 2&3&1\\end{bmatrix}, C=\\begin{bmatrix}2&-1&0\\\\ -3&0&2\\\\ 0&1&4\\end{bmatrix}$ のとき、次の行列を求めよ。",
+      "description_sub": "The matrix $X$ satisfying $2X+3A=B$",
+      "description_sub_ja": "$2X+3A=B$ を満たす行列 $X$"
+    },
+    {
+      "problem_id": "2-6-(1)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Using the inverse formula for $2 \\times 2$ invertible matrices, answer the following question.",
+      "description_main_ja": "2次正則行列の逆行列の公式を用いて、次の問いに答えよ。",
+      "description_sub": "Find the inverse matrix of the following matrix.\n$\\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\ \\sin\\theta&-\\cos\\theta\\end{bmatrix}$",
+      "description_sub_ja": "次の行列の逆行列を求めよ。\\n$\\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\ \\sin\\theta&-\\cos\\theta\\end{bmatrix}$"
+    },
+    {
+      "problem_id": "6-(14)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "For $A=\\begin{bmatrix}1&-2\\\\ -2&3\\end{bmatrix}, B=\\begin{bmatrix}1&-2\\\\ 1&-1\\end{bmatrix}, M=\\begin{bmatrix}A&B\\end{bmatrix}$, answer the following question.",
+      "description_main_ja": "$A=\\begin{bmatrix}1&-2\\\\ -2&3\\end{bmatrix}, B=\\begin{bmatrix}1&-2\\\\ 1&-1\\end{bmatrix}, M=\\begin{bmatrix}A&B\\end{bmatrix}$ について、次の問いに答えよ。",
+      "description_sub": "Find the matrix $X$ satisfying $AXA=B$.",
+      "description_sub_ja": "$AXA=B$ を満たす行列 $X$ を求めよ。"
+    },
+    {
+      "problem_id": "2-6-(2)",
+      "knowledge_component": "Matrix Operations and Inverse Matrices",
+      "knowledge_component_ja": "行列演算と逆行列",
+      "description_main": "Using the inverse formula for $2 \\times 2$ invertible matrices, answer the following question.",
+      "description_main_ja": "2次正則行列の逆行列の公式を用いて、次の問いに答えよ。",
+      "description_sub": "Given $A=\\begin{bmatrix}5&-7\\\\ 2&-3\\end{bmatrix}, B=\\begin{bmatrix}1&-2\\\\ -3&4\\end{bmatrix}$, find the matrix $X$ satisfying $AX+2B=BA$.",
+      "description_sub_ja": "$A=\\begin{bmatrix}5&-7\\\\ 2&-3\\end{bmatrix}, B=\\begin{bmatrix}1&-2\\\\ -3&4\\end{bmatrix}$ のとき、$AX+2B=BA$ を満たす行列 $X$ を求めよ。"
+    }
+  ]
+}
